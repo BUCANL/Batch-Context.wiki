@@ -59,7 +59,3 @@ GNU General Public License for more details.*
 *You should have received a copy of the GNU General Public License
 along with this program (LICENSE.txt file in the root directory); if not, write to the Free Software
 Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA*
-
-*Updated/Verified by Brad Kennedy on 2017-08-01*
-
-[ :arrow_up: Top of Page](#)  
