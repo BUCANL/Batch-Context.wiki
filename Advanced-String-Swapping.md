@@ -1,4 +1,3 @@
-# Advanced String Swapping 
 This section elaborates on the many things one can do with the sting swapping methods used in this plug in.
 String swapping is used to quickly edit configuration files and history template scripts. The function that preforms the work is **Key String Swap** (key_strswap) and you can find its help text below for more information.
 
