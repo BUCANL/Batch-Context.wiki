@@ -1,5 +1,5 @@
 This section elaborates on the many things one can do with the sting swapping methods used in this plug in.
-String swapping is used to quickly edit configuration files and history template scripts. The function that preforms the work is **Key String Swap** (key_strswap) and you can find its help text below for more information.
+String swapping is used to quickly edit configuration files and history template scripts. The function that performs the work is **Key String Swap** (key_strswap) and you can find its help text below for more information.
 
 # Example 1  
 The most basic string swap is a direct swap  
@@ -33,7 +33,7 @@ As  you can see the swap string was not directly replaced. The extra arguments i
 This  got rid of the file extension allowing the *_sa_purge.set* to fit nicely to the end of the new file name.
 
 # Example 3 
-Using this schema you can make any number of alterations to the strings you are swapping in. This is very helpful for naming jobs, for example if we wanted to remove the name of the participant from the file name and add the script name that is executing we could
+Using this schema you can make any number of alterations to the strings you are swapping in. This is very helpful for naming jobs, for example we can remove the name of the participant from the file name and add the script name that is executing.
 
  * File Name is , ```Subject_1_John_Doe_GoNoGoTask.set```  
 
@@ -44,7 +44,7 @@ Using this schema you can make any number of alterations to the strings you are 
 
  * Jobname/Script name generated to run is, ```s01_scalpart_Subject_1_GoNoGoTask.set``` 
 
-This is expecially helpful running batches on files with long names, matlab will only run scripts with names less then 64 characters. For file names such as *eeg_RSVP_Study_session_1_task_main_subjectLabId_10__1_KMM_recording_1.bdf* running a script named after the subject would not be possible without cutting out parts first. As the important information is the session/subject number you could use the same technique as above to cut out everything else  after that using a **...,_,-9]**.
+This is especially helpful running batches on files with long names because matlab will only run scripts on files with names less than 64 characters. For file names such as *eeg_RSVP_Study_session_1_task_main_subjectLabId_10__1_KMM_recording_1.bdf* running a script named after the subject would not be possible without cutting out parts first. As the important information is the session/subject number you could use the same technique as above to cut out everything else  after that using a **...,_,-9]**.
 
 # Help
   key_strswap() - Replace any instance of a key string surrounded by brackets
@@ -79,7 +79,7 @@ This is expecially helpful running batches on files with long names, matlab will
   By specifying specific swapstr characters within instr it is also
   possible to manipulate how the swapstr ends up being expressed in the
   resulting instr. This can be valuable when generating an
-  ourput filename given an input file name in swapstr. For example, if we
+  output filename given an input file name in swapstr. For example, if we
   want to truncate the beginning of the infname and change the suffix of
   the infname when generating the output file name we could modify instr
   such that:
