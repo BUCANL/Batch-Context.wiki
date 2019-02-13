@@ -1,5 +1,3 @@
-# Builtin String Swaps
-
 Builtin String Swaps are string swaps that should be available for replacement in all scripts by default.
 
 * batch_dfn
