@@ -8,10 +8,10 @@ The batch_context plugin relies on two types of configuration files in order to 
 This is a single config text file that specifies local and remote directories and system communication. It is unique to the *user* and the *project*. A user needs to create a new one of these for every project. :so: Name the file to includes the project, user and execution type.   
 (:b: *contextconfig_local.cfg* and *contextconfig_remote.cfg* )
 2.  **Batch Config Files**
-These are config text files are are unique to each pipeline *script*, but do not need to be changed according to the user or project. These handle the data file identification, pipeline order, software and computing resources of each of the scripts. :so: It is recommended that these are named to mirror their corresponding scripts.   
+These are config text files that are unique to each pipeline *script*, but do not need to be changed according to the user or project. These handle the data file identification, pipeline order, software and computing resources of each of the scripts. :so: It is recommended that these are named to mirror their corresponding scripts.   
 (:b: *c1_.scalpart.cfg*  is the config file for *s1_scalpart.htb*)
 
-:so: Save you config files as text files, this will make them easy to view, edit and save outside of the batch_context user interface.  
+:so: Save your config files as text files, this will make them easy to view, edit and save outside of the batch_context user interface.  
 :b: All the configuration files are saved as .cfg and located in the *analysis/support/config* directory.  
 
 # Context configuration files (*.cfg)
@@ -79,7 +79,7 @@ A detailed description of each of the fields can be found below:
  *** 
 
 **11. Miscellaneous Locations**  
-* This field allows allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
+* This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
 :b: Default left as    '  '.  
 
  ***  
@@ -130,7 +130,7 @@ You can create a new or edit and old batch config in this user interface. To loa
 * Job Initialization (job_init)
   * Is inserted before each datafile in a specific submit.sh script. We use this to add LD_RUN_PATH to LD_LIBRARY_PATH before running Amica in this reference pipeline.
 * M file name (mfile_name)
-  * Used for the Octave/Matlab script file name, also used as the log name. This allows us to make log and mfile names that are a specific as we need.
+  * Used for the Octave/Matlab script file name, also used as the log name. This allows us to make log and mfile names that are as specific as we need.
   * This field accepts `[batch_dfn]` and `[batch_hfn]` string swaps
 * Script Prefix / M File Init (m_init)
   * Is run in each m file that batch_context generates, used to setup environment specific settings and imports in Octave/Matlab
@@ -155,7 +155,7 @@ You can create a new or edit and old batch config in this user interface. To loa
   * Arbitrary options to pass after the software field, often used for --traditional in Octave, we moved away from --traditional with out reference pipeline and instead added the specific options to the octave.minit due to bugs that exist in the current stable version of octave.
 
 ## Saving
-Once you have filled out all of the fields  click on the `| Save As |` button to save. If you have multiple files open *Ctrl - Click* to select as many as you would like to save. These will **not** be combined into one file. It is recommended that the files are named to mirror their corresponding scripts as they used hand in hand. (ie. *S1_Script1.htb* and *C1_Script1.cfg* )
+Once you have filled out all of the fields  click on the `| Save As |` button to save. If you have multiple files open *Ctrl - Click* to select as many as you would like to save. These will **not** be combined into one file. It is recommended that the files are named to mirror their corresponding scripts as they are used hand in hand. (ie. *S1_Script1.htb* and *C1_Script1.cfg* )
 Now when running a job you can simply load this file and it will populate the required fields for you. You can also use the text file created as a template to quickly edit and create new batch config files in a text editor.   
 
 *** 
