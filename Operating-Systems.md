@@ -1,4 +1,3 @@
-# Operating Systems
 Using batch context for local batching should work for any operating system you are using.
 
 Submitting jobs to a remote cluster requires a **ssh** environment and it works differently depending on your operating system.
