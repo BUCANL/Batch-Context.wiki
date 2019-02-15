@@ -28,7 +28,7 @@ All of these components will need to be selected and/or loaded into the main bat
 * [Builtin String Swaps](builtin-string-swaps)
 * [Advanced String Swapping](advanced-string-swapping)
 * [Linux/Mac versus Windows](operating-systems)
-* [Contacting Us](contributing)
+* [Contacting Us](contacting-us)
 
 ***  
 
