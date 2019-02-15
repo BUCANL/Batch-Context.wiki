@@ -1,4 +1,3 @@
-# Contacting Us
 If you have any questions or concerns about this project don't hesitate to contact us.  
 
 **James Desjardins**   
