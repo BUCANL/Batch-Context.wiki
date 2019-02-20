@@ -80,25 +80,3 @@ EEG = eeg_checkset( EEG );
 disp('TIME TO: FILTER HIGH PASS...');
 toc
 ```
-
-## Building Manual Steps into your Pipeline
-Creating a pipeline with manual steps is also possible when running the batch locally. In the example below the batch will automatically open the file and do a plot. It will then wait for the user to type in the *ms* milliseconds time they would like to investigate. It then proceeds to open that time frame for inspection. Once the first plot is closed, the next .m file will run and load the next dataset. This aspect speeds up any manual steps that you need to do, such as investigating time frame, component, channel or location differences between subjects.
-
-Please note that if you use manual steps / user input during a pipeline script you cannot run this remotely on a parallel cluster without additional modification/tooling.
-
-```matlab
-% LOAD DATASET FILE...
-EEG = pop_loadset('filename','[batch_dfn]','filepath','[batch_dfp]');
-EEG = eeg_checkset(EEG);
-h1=figure; pop_timtopo(EEG, [-200  600], [100], 'ERP data and scalp maps of En');
-ms = input('TYPE IN MS TO PLOT TOPO\n');
-% Stops and waits for input
-h2=figure;pop_topoplot(EEG,1, ms,'[batch_dfn],[1 1]' ,0,'electrodes','labels');
-% Stops and waits until window is closed
-uiwait(gcf);
-% Proceeds to next data file
-```
-
-***
-
-[ :house: **Return to Main Page**](home)
