@@ -1,12 +1,7 @@
-If you have any questions or concerns about this project don't hesitate to contact us.  
+If you have any questions or concerns about this project don't hesitate to contact us, or use the issue tracker.
 
 **James Desjardins**   
 High Performance Computing Consultant  
 SHARCNET, Compute/Calcul Ontario  
 Brock University  
-james.desjardins@computeontario.ca  
-
-*** 
-
-[ :arrow_up: Top of Page](#)  
-[ :house: Home](home)
+james.desjardins@computeontario.ca
