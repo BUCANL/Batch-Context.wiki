@@ -17,36 +17,36 @@ A detailed description of each of the fields can be found below:
 
 *Required for All Jobs:*
 
-** Log Path**  
+**Log Path**  
 * This is the directory location of your log folder. The log folder is used to collect the intermediate scripts created and used for each file, as well as  collecting any error messages.      
 
-** Project Root Directory**  
+**Project Root Directory**  
 * Directory location of your project folder. To be set on an individual basis. 
 
-** Dependency Root Directory**  
+**Dependency Root Directory**  
 * This is the directory location of your project dependencies. These include EEGLAB and any relevant plugins.
 
 *Only Required for Remote Jobs:*
 
-** Username for the Remote Host**  
+**Username for the Remote Host**  
 * Username for your remote host.
 
-** Host for Compute Execution**  
+**Host for Compute Execution**  
 * This is the computational system on which jobs will be submitted to the scheduler.
 
-** Project Root Archive Address**  
+**Project Root Archive Address**  
 * This is the address to the archive copy of the project folder. This is on a long term storage system that is not used for compute access but rather for backup of persistent files.
 
-** Project Root Work Address**  
+**Project Root Work Address**  
 * This is the address to the working copy of the project folder. This is on a short term storage system that has good performance with compute nodes. 
 
-** Dependency Address**  
+**Dependency Address**  
 * This is the address to the path where necessary files (e.g. the EEGLAB file distribution) are located for access by the compute nodes. Typically this folder is included within each project's file distribution but it can also be a central location shared among several projects.
 
-** Archive Mount Directory**  
+**Archive Mount Directory**  
 * This is the local path where the remote archive directory can be mounted (e.g. using [sshfs](remote-start-up)). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [Local_project] is empty.
 
-** Work Mount Directory**  
+**Work Mount Directory**  
 *  This is the local path where the remote work directory can be mounted (e.g. using [sshfs](remote-start-up)). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [local_project] is empty.  
 
 ** Miscellaneous Locations**  
