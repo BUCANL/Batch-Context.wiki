@@ -6,7 +6,6 @@ This is a single config text file that specifies local and remote directories an
 :so: Save your config files as text files, this will make them easy to view, edit and save outside of the batch_context user interface.  
 :b: All the configuration files are saved as .cfg and located in the *analysis/support/config* directory.  
 
-# Context configuration files (*.cfg)
 You will need a unique context config file for each project. To get started go to:  
  * *File ->Batch-> Context Configuration*
 ![newbatchclipped](/uploads/97de63b4c08fe414381ae2b6df6222e3/newbatchclipped.png)   
@@ -24,7 +23,6 @@ A detailed description of each of the fields can be found below:
 * This is the directory location of your log folder. The log folder is used to collect the intermediate scripts created and used for each file, as well as  collecting any error messages.      
 :b: Default set to the *analysis/log* directory.
 
- ***   
 **2. Project Root Directory**  
 * This is the directory location of your project folder.  
 :b: Default left as    ' '    as you will have set the matlab workspace to your project_name directory.  
@@ -36,7 +34,6 @@ A detailed description of each of the fields can be found below:
  ***   
 *Only Required for Remote Jobs*
  ***   
-
 
 **4. Username for the Remote Host**  
 * This will be your username for your remote host.    
@@ -58,8 +55,6 @@ A detailed description of each of the fields can be found below:
 * This is the address to the path where necessary files (e.g. the EEGLAB file distribution) are located for access by the compute nodes. Typically this folder is included within each project's file distribution but it can also be a central location shared among several projects.   
 :b: :warning: Default of *dtn.sharnet.ca:/work/user_name/project_name/analysis/support/dependencies* needs to be adjusted for your job.
 
- *** 
-
 **9. Archive Mount Directory**  
 * This is the local path where the remote archive directory can be mounted (e.g. using [sshfs](remote-start-up)). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [Local_project] is empty.
 :b: Default set to *remote_archive*   
@@ -67,8 +62,6 @@ A detailed description of each of the fields can be found below:
 **10. Work Mount Directory**  
 *  This is the local path where the remote work directory can be mounted (e.g. using [sshfs](remote-start-up)). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [Local_project] is empty.
 :b: Default set to *remote_work*   
-
- *** 
 
 **11. Miscellaneous Locations**  
 * This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
