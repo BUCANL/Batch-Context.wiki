@@ -99,16 +99,6 @@ Once you have filled out all of the fields click on the `| Save As |` button to 
 (:b: *contextconfig_local.txt* and *contextconfig_remote.txt*  can be found in the *analysis/support/config* directory). 
 Now when running a job you can simply load this file and it will populate the required fields for you. You can also use this text file as a template to quickly edit and create new context config files in a text editor. 
 
-# Batch Configuration Files (*.cfg)
-There needs to be a unique batch config file created for each script in the pipeline. Batch config files are not dependent on the project or the user.  
-:so: Only create one local and one remote file for each script. To get started go to:  
- * *File -> Batch -> Batch Configuration*  
-![newbatchclipped](/uploads/a1b917166c73b03ae7a020e94f789ac9/newbatchclipped.png)
-
-## Editing  
-You can create a new or edit and old batch config in this user interface. To load existing batch files click on the `| Get Batch Config File Names |` button.  This interface allows you to look at, and edit, multiple config files at once. This helps you visualize the pipeline order, and ensure that every script you are using has a designated configuration file for it. If you are loading you can adjust the order of the files by changing the names of them in the the load window. If you do not change anything they will be loaded alphabetically. You will need to fill out a number of fields depending on whether you will be running the job locally or remotely.  
-![editconfigbuttons](/uploads/15cfea01e62161d13011548c19254ffe/editconfigbuttons.png)
-
 ## Saving
 Once you have filled out all of the fields  click on the `| Save As |` button to save. If you have multiple files open *Ctrl - Click* to select as many as you would like to save. These will **not** be combined into one file. It is recommended that the files are named to mirror their corresponding scripts as they are used hand in hand. (ie. *S1_Script1.htb* and *C1_Script1.cfg* )
 Now when running a job you can simply load this file and it will populate the required fields for you. You can also use the text file created as a template to quickly edit and create new batch config files in a text editor.   
