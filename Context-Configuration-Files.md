@@ -2,9 +2,6 @@ The batch_context plugin relies on two types of configuration files in order to 
 1.  A **Context Config File**
 This is a single config text file that specifies local and remote directories and system communication. It is unique to the *user* and the *project*. A user needs to create a new one of these for every project. :so: Name the file to includes the project, user and execution type.   
 (:b: *contextconfig_local.cfg* and *contextconfig_remote.cfg* )
-2.  **Batch Config Files**
-These are config text files that are unique to each pipeline *script*, but do not need to be changed according to the user or project. These handle the data file identification, pipeline order, software and computing resources of each of the scripts. :so: It is recommended that these are named to mirror their corresponding scripts.   
-(:b: *c1_.scalpart.cfg*  is the config file for *s1_scalpart.htb*)
 
 :so: Save your config files as text files, this will make them easy to view, edit and save outside of the batch_context user interface.  
 :b: All the configuration files are saved as .cfg and located in the *analysis/support/config* directory.  
@@ -97,8 +94,4 @@ For more information visit the [Mounting the Project](remote-start-up#mounting-t
 ## Saving
 Once you have filled out all of the fields click on the `| Save As |` button to save the file. :so: Name this file to includes the project and the user   
 (:b: *contextconfig_local.txt* and *contextconfig_remote.txt*  can be found in the *analysis/support/config* directory). 
-Now when running a job you can simply load this file and it will populate the required fields for you. You can also use this text file as a template to quickly edit and create new context config files in a text editor. 
-
-## Saving
-Once you have filled out all of the fields  click on the `| Save As |` button to save. If you have multiple files open *Ctrl - Click* to select as many as you would like to save. These will **not** be combined into one file. It is recommended that the files are named to mirror their corresponding scripts as they are used hand in hand. (ie. *S1_Script1.htb* and *C1_Script1.cfg* )
-Now when running a job you can simply load this file and it will populate the required fields for you. You can also use the text file created as a template to quickly edit and create new batch config files in a text editor.   
+Now when running a job you can simply load this file and it will populate the required fields for you. You can also use this text file as a template to quickly edit and create new context config files in a text editor.
