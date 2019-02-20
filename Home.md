@@ -17,7 +17,7 @@ remote server addresses and facilitates working with remote environments.
 ## Getting Started
 Running batch context typically requires the following properties
 1. Data Files  
-2. [History Batch Files (Scripts)](script-files)   
+2. [History Batch Files](script-files)   
 3. [Context Configuration Files](context-configuration-files)     
 4. [Batch Configuration Files](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context/wikis/configuration-files#batch-configuration-files-cfg)    
  
