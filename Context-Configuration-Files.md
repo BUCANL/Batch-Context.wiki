@@ -13,9 +13,9 @@ You will need a unique context config file for each project. To get started go t
 ## Editing  
 You can create a new or edit an old context config in this user interface. To load an existing config file click on the `| Load Context Config |` button.  You will need to fill out a number of fields depending on whether you will be running the job locally or remotely.  All jobs must fill out the local dependency fields at the top of the block.  
 ![contextedit](/uploads/936947f6c07f2c7ba518432524a44d4d/contextedit.png)  
- *** 
+
 A detailed description of each of the fields can be found below:   
- ***   
+
 *Required for All Jobs*
 
 **1. Log Path**  
