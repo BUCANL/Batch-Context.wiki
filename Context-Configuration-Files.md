@@ -49,7 +49,7 @@ A detailed description of each of the fields can be found below:
 **Work Mount Directory**  
 *  This is the local path where the remote work directory can be mounted (e.g. using [sshfs](remote-start-up)). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [local_project] is empty.  
 
-** Miscellaneous Locations**  
+**Miscellaneous Locations**  
 * This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
 
 ### Optional Settings:
