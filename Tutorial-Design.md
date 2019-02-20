@@ -8,10 +8,6 @@
 [[7]](tutorial-running-remotely)
 [[8]](tutorial-completed-pipeline)
 
-**Tables of Contents**
-
-[[_TOC_]]
-
 # Intro
 
 Our pipeline will be based on the 
@@ -31,7 +27,6 @@ we will start with initialization, fork to several amica processes, then merge b
 * s02-s03 will do Amica runs
 * s04 will compare the least likelihoods and record them in the marks data
 
-*Updated/Verified by Brad Kennedy on 2017-08-15*
 
 [ :arrow_up: Top of Page](#)  
 [ :house: Home](home)
