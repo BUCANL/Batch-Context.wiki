@@ -28,5 +28,4 @@ All of these components will need to be selected and/or loaded into the main bat
 * [Builtin String Swaps](builtin-string-swaps)
 * [Advanced String Swapping](advanced-string-swapping)
 * [Linux/Mac versus Windows](operating-systems)
-* [Contacting Us](contacting-us)te to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA*
+* [Contacting Us](contacting-us)
