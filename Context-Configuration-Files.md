@@ -71,8 +71,6 @@ System variables are custom system commands you can quickly make using the other
 
 These are strings that will have key strings swapped and then made available for editing before being passed to the "system" command for execution in the system terminal.
 
-For more information visit the [Mounting the Project](remote-start-up#mounting-the-project) on the [Managing Remote Projects](remote-start-up) page.
-
 ## Saving
 Once you have filled out all of the fields click on the `| Save As |` button to save the file. :so: Name this file to includes the project and the user   
 (:b: *contextconfig_local.txt* and *contextconfig_remote.txt*  can be found in the *analysis/support/config* directory). 
