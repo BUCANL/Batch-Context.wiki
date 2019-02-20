@@ -1,7 +1,8 @@
-The batch_context extension for EEGLAB provides an interface for generating data 
+The Batch Context extension for EEGLAB provides an interface for generating data 
 processing pipelines and executing them on multiple data files either locally or 
 on remote compute clusters. This extension also provides the tools needed to manage 
-remote server addresses and facilitates working with remote environments. 
+remote server addresses and facilitates working with remote environments.
+
 *** 
 
 ## Benefits
@@ -15,7 +16,7 @@ remote server addresses and facilitates working with remote environments.
 * [Creating and running local htb files](https://www.youtube.com/watch?v=KKuX-k5hF1A)
 * [Remote job submission and parameter configuration](https://www.youtube.com/watch?v=32axMVYFFBA)
  
-# Getting Started!
+## Getting Started
 Running batch context typically requires the following properties
 1. Data Files  
 2. [History Batch Files (Scripts)](script-files)   
@@ -24,7 +25,7 @@ Running batch context typically requires the following properties
  
 All of these components will need to be selected and/or loaded into the main batch context user interface before the batch can be executed. Running your data files in a batch is an effective way to execute scripted pipelines, modules or procedures on large sets of data files.  
 
-**Reference and Help**
+##Reference and Help
 * [Builtin String Swaps](builtin-string-swaps)
 * [Advanced String Swapping](advanced-string-swapping)
 * [Linux/Mac versus Windows](operating-systems)
