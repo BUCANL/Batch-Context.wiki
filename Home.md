@@ -8,7 +8,7 @@ remote server addresses and facilitates working with remote environments.
 * Save script and configuration files that contain everything that is required to replicate an analysis pipeline across data files or studies
 * Run jobs on clusters in highly parallel environments
 * Write your own adapters for your own custom schedulers in a contained way
-* Submit jobs with dynamic resource parameters that optimize resource allocation leading to lower queue times in competitive resource allocations
+* Submit jobs with dynamic resource parameters that optimize resource allocation leading to lower queue times in competitive resource allocation environments
 
 ## Video Tutorials
 * [Creating and running local htb files](https://www.youtube.com/watch?v=KKuX-k5hF1A)
