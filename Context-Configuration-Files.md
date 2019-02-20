@@ -16,7 +16,7 @@ You can create a new or edit an old context config in this user interface. To lo
 
 A detailed description of each of the fields can be found below:   
 
-*Required for All Jobs*
+*Required for All Jobs:*
 
 **1. Log Path**  
 * This is the directory location of your log folder. The log folder is used to collect the intermediate scripts created and used for each file, as well as  collecting any error messages.      
@@ -30,9 +30,7 @@ A detailed description of each of the fields can be found below:
 * This is the directory location of your project dependencies. These included EEGLAB and any plugins.  
 :b: Default set to the *analysis/support/dependencies* directory.  
 
- ***   
-
-*Only Required for Remote Jobs*
+*Only Required for Remote Jobs:*
 
 **4. Username for the Remote Host**  
 * This will be your username for your remote host.    
@@ -66,23 +64,14 @@ A detailed description of each of the fields can be found below:
 * This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
 :b: Default left as    '  '.  
 
- ***  
-*Optional Settings*
+*Optional Settings:*
 
-12. System Variables
+**12. System Variables**
 System variables are custom system commands you can quickly make using the other context configuration variables. 
 
 These are strings that will have key strings swapped and then made available for editing before being passed to the "system" command for execution in the system terminal.
 
-For more information visit the [Mounting the Project](remote-start-up#mounting-the-project) on the [Managing Remote Projects](remote-start-up) page.  
-
-Default set as:  
-*sshfs [remote_user_name]@[remote_project_archive] [cd]/[mount_archive]  
-sshfs [remote_user_name]@[remote_project_work] [cd]/[mount_work]  
-meld [local_project]/analysis [cd]/[mount_work]/analysis &  
-meld [local_project]/analysis [cd]/[mount_archive]/analysis [cd]/[mount_work]/analysis &  
-fusermount -u [cd]/[mount_archive]  
-fusermount -u [cd]/[mount_work]*     
+For more information visit the [Mounting the Project](remote-start-up#mounting-the-project) on the [Managing Remote Projects](remote-start-up) page.
 
 ## Saving
 Once you have filled out all of the fields click on the `| Save As |` button to save the file. :so: Name this file to includes the project and the user   
