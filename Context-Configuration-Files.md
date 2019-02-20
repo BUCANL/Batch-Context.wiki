@@ -1,10 +1,9 @@
 The batch_context plugin relies on two types of configuration files in order to correctly handle the job batch. The first is a Context Configuration file. This is a text file that specifies local and remote directories and system communications. It is unique to the user and the project. Users should create a new context configuration for each project. Context configuration are to be saved as text files. This will make them easy to work with in the future. Context configuration files are typically given the file 'cfg' file extension.
 
-To begin creation of a new context configuration go to:  
+To begin creation of a new context configuration in the EEGLAB main figure, go to:  
  * *File -> Batch -> Context Configuration*
 
-You can create a new or edit an old context config in this user interface. To load an existing config file click on the `| Load Context Config |` button.  You will need to fill out a number of fields depending on whether you will be running the job locally or remotely.  All jobs must fill out the local dependency fields at the top of the block.  
-![contextedit](/uploads/936947f6c07f2c7ba518432524a44d4d/contextedit.png)  
+From this menu you can either manually fill each field as necessary, or load a previously defined configuration via the 'Load context config' button.
 
 A detailed description of each of the fields can be found below:   
 
