@@ -18,7 +18,7 @@ This documentation provides a step-by-step pipeline creation tutorial. We hope t
 # Dependencies
 
 ## Matlab
-Batch Context in its current format requires Matlab for the GUI portion. Most features of Batch Context are written with Octave compatibility in mind however. Batch Context is tested and working in the two version of Matlab we have available in our Lab. We however, will make an effort to support any newer version of Matlab, please make an issue in our 
+Batch Context in its current format requires Matlab for the GUI portion. However, most features of Batch Context are written with Octave compatibility in mind. Batch Context is tested and working in the two versions of Matlab we have available in our Lab. We will make an effort to support any newer version of Matlab. Please make an issue in our 
 [repo](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context/issues)
 if you find a bug and we also accept 
 [merge requests](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context/merge_requests).
@@ -40,12 +40,12 @@ Git is usually available on Unix/Linux/MacOS by default, if you do not have git 
 
 ***Windows***
 
-If you are using Windows you may use [Git for Windows](https://git-for-windows.github.io/). You may also use a Linux/Unix/Posix compatibility layer such as Windows Subsystem for Linux (WSL) aka  Bash on Ubuntu for Windows, Bash on Windows 10,  or whatever marketing term they are using this week. Or you may also use `git` as a part of cygwin. We, however, will not support GUI based bash and will provide all documentation for git as it is on Linux.
+If you are using Windows you may use [Git for Windows](https://git-for-windows.github.io/). You may also use a Linux/Unix/Posix compatibility layer such as Windows Subsystem for Linux (WSL) aka Bash on Ubuntu for Windows, Bash on Windows 10. Or you may also use `git` as a part of cygwin. We, however, will not support GUI based bash and will provide all documentation for git as it is on Linux.
 
 ## EEGLAB 
 We support the newest stable version of EEGLAB, we will also accept 
 [Merge Requests](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context/merge_requests) 
-for compatibility with future version of EEGLAB.
+for compatibility with future versions of EEGLAB.
 
 The newest version of EEGLAB can be obtained from the 
 [Swartz Center for Computational Neuroscience](https://sccn.ucsd.edu/eeglab/downloadtoolbox.php)
