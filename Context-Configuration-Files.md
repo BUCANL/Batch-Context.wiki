@@ -1,8 +1,3 @@
-**Table of Contents**
-
-[[_TOC_]]
-
-# Introduction
 The batch_context plugin relies on two types of configuration files in order to correctly handle the job batch.
 1.  A **Context Config File**
 This is a single config text file that specifies local and remote directories and system communication. It is unique to the *user* and the *project*. A user needs to create a new one of these for every project. :so: Name the file to includes the project, user and execution type.   
