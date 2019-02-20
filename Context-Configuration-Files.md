@@ -1,15 +1,8 @@
-The batch_context plugin relies on two types of configuration files in order to correctly handle the job batch.
-1.  A **Context Config File**
-This is a single config text file that specifies local and remote directories and system communication. It is unique to the *user* and the *project*. A user needs to create a new one of these for every project. :so: Name the file to includes the project, user and execution type.
+The batch_context plugin relies on two types of configuration files in order to correctly handle the job batch. The first is a Context Configuration file. This is a text file that specifies local and remote directories and system communications. It is unique to the user and the project. Users should create a new context configuration for each project. Context configuration are to be saved as text files. This will make them easy to work with in the future. Context configuration files are typically given the file 'cfg' file extension.
 
-Save your config files as text files, this will make them easy to view, edit and save outside of the batch_context user interface.  
-All the configuration files are saved as .cfg and located in the *analysis/support/config* directory.  
+To begin creation of a new context configuration go to:  
+ * *File -> Batch -> Context Configuration*
 
-You will need a unique context config file for each project. To get started go to:  
- * *File ->Batch-> Context Configuration*
-![newbatchclipped](/uploads/97de63b4c08fe414381ae2b6df6222e3/newbatchclipped.png)   
-
-## Editing  
 You can create a new or edit an old context config in this user interface. To load an existing config file click on the `| Load Context Config |` button.  You will need to fill out a number of fields depending on whether you will be running the job locally or remotely.  All jobs must fill out the local dependency fields at the top of the block.  
 ![contextedit](/uploads/936947f6c07f2c7ba518432524a44d4d/contextedit.png)  
 
