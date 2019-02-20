@@ -1,6 +1,6 @@
 The Batch Context extension for EEGLAB provides an interface for generating data 
 processing pipelines and executing them on multiple data files either locally or 
-on remote compute clusters. This extension also provides the tools needed to manage 
+on remote clusters. This extension also provides the tools needed to manage 
 remote server addresses and facilitates working with remote environments.
 
 ## Benefits
