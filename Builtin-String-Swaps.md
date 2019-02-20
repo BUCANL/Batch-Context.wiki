@@ -1,4 +1,4 @@
-Builtin String Swaps are string swaps that should be available for replacement in all scripts by default.
+Each string swap label listed below is available to use in every htb file by default.
 
 * batch_dfn
    * data file name
@@ -24,7 +24,3 @@ Builtin String Swaps are string swaps that should be available for replacement i
    *  as specified in batch_context
 * mount_work
    *  as specified in batch_context
-
-*Updated/Verified by Brad Kennedy on 2017-08-08*
-
-[ :house: **Return to Main Page**](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context/wikis/home)
