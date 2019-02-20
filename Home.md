@@ -24,7 +24,7 @@ Running batch context typically requires the following properties
 All of these components will need to be selected and/or loaded into the main batch context user interface before the batch can be executed. Running your data files in a batch is an effective way to execute scripted pipelines, modules or procedures on large sets of data files.  
 
 ## Reference and Help
-* [Builtin String Swaps](builtin-string-swaps)
-* [Advanced String Swapping](advanced-string-swapping)
+* [Built-in String Swaps](builtin-string-swaps)
+* [Advanced String Swaps](advanced-string-swapping)
 * [Operating Systems](operating-systems)
 * [Contacting Us](contacting-us)
