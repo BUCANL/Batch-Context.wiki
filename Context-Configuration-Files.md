@@ -54,7 +54,7 @@ A detailed description of each of the fields can be found below:
 
 ### Optional Settings:
 
-** System Variables**
+**System Variables**
 *System variables are custom system commands you can quickly make using the other context configuration variables. These are strings that will have key strings swapped and then made available for editing before being passed to the "system" command for execution in the system terminal.
 
 ## Saving
