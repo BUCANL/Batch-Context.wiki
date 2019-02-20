@@ -58,4 +58,4 @@ A detailed description of each of the fields can be found below:
 *System variables are custom system commands you can quickly make using the other context configuration variables. These are strings that will have key strings swapped and then made available for editing before being passed to the "system" command for execution in the system terminal.
 
 ## Saving
-Once you have filled out all of the fields click on the ***Save As** button to save the file. When running a job in the future, you can simply load this file and it will populate the required fields.
+Once you have filled out all of the fields click on the **Save As** button to save the file. When running a job in the future, you can simply load this file and it will populate the required fields.
