@@ -87,7 +87,5 @@ git clone 'git@git.sharcnet.ca:bucanl_eeglab_extensions/batch_context.git'
 Or just [download the zip from here](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context) and extract it into dependencies/eeg/plugins
 
 
-*Updated/Verified by Brad Kennedy on 2017-08-15*
-
 [ :arrow_up: Top of Page](#)  
 [ :house: Home](home)
