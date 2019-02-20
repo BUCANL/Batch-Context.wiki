@@ -15,7 +15,7 @@ You can create a new or edit an old context config in this user interface. To lo
 
 A detailed description of each of the fields can be found below:   
 
-*Required for All Jobs:*
+### Required for All Jobs:
 
 **Log Path**  
 * This is the directory location of your log folder. The log folder is used to collect the intermediate scripts created and used for each file, as well as  collecting any error messages.      
@@ -26,7 +26,7 @@ A detailed description of each of the fields can be found below:
 **Dependency Root Directory**  
 * This is the directory location of your project dependencies. These include EEGLAB and any relevant plugins.
 
-*Only Required for Remote Jobs:*
+### Only Required for Remote Jobs:
 
 **Username for the Remote Host**  
 * Username for your remote host.
@@ -52,7 +52,7 @@ A detailed description of each of the fields can be found below:
 ** Miscellaneous Locations**  
 * This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
 
-*Optional Settings:*
+### Optional Settings:
 
 ** System Variables**
 *System variables are custom system commands you can quickly make using the other context configuration variables. These are strings that will have key strings swapped and then made available for editing before being passed to the "system" command for execution in the system terminal.
