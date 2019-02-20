@@ -3,8 +3,6 @@ processing pipelines and executing them on multiple data files either locally or
 on remote compute clusters. This extension also provides the tools needed to manage 
 remote server addresses and facilitates working with remote environments.
 
-*** 
-
 ## Benefits
 * Provides a simple front end interface for researchers to batch process scripted analysis pipelines on multiple data files
 * Save script and configuration files that contain everything that is required to replicate an analysis pipeline across data files or studies
