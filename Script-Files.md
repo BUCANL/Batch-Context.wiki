@@ -14,8 +14,8 @@ This pipeline has 7 .htb scripts and thus makes a .m file for each script contai
 If we were to run 1 data files through this pipeline we would automatically generate 1 x 7 = 7 unique .m scripts and run them each in succession. Locally these would be executed in matlab one at a time.  
 
 # Swap String  
-String swapping is an essential aspect of creating an efficient pipeline. It works by writing the .htb scripts filled with strings in [   ] brackets rather than values. The script will not be able to run on its own, but when used in conjunction with a configuration file in the batch context plugin you can rapidly create unique .m scripts for each of your data .set files. You can also adjust the the script function parameters without permanently changing the code. 
-Below we have a .htb pipeline script that is looking for 5 swap string inputs 4 from the custom configuration file, and 1 from the dataset file name. The  configuration swap string  should look like this:
+String swapping is an essential aspect of creating an efficient pipeline. It works by writing the .htb scripts filled with strings in [   ] brackets rather than values. The script will not be able to run on its own, but when used in conjunction with a configuration file in the batch context plugin you can rapidly create unique .m scripts for each of your data .set files. You can also adjust the script function parameters without permanently changing the code. 
+Below we have a .htb pipeline script that is looking for 5 swap string inputs; 4 from the custom configuration file and 1 from the dataset file name. The  configuration swap string  should look like this:
 ```
     [in_path],analysis/data/1_init
     [low_bound],.1
@@ -34,7 +34,7 @@ You can have any number of swap strings and for any type of variable, as the str
 ***  
 
 ## Looking into the Example Further
-Below is the code representing the graphic above. As you can see the [strings] have been replace with the correct 'strings' or values. The first example is switching out for a string and the second is when switching out for a numeric.  
+Below is the code representing the graphic above. As you can see the [strings] have been replaced with the correct 'strings' or values. The first example is switching out for a string and the second is when switching out for a numeric.  
 **Loading Data Files:**  
  * **Before string swap:** The strings [batch_dfn] and [in_path] are waiting to be replaced.  
 
