@@ -1,4 +1,4 @@
-Each string swap label listed below is available to use in every htb file by default.
+Each string swap label listed below is available to use in every htb file by default without modifying configuration files:
 
 * batch_dfn
    * data file name
