@@ -26,8 +26,7 @@ You can have any number of swap strings and for any type of variable, as the str
 ## Example
 Below are two examples illustrating the string swap process as outlined above.
 
-**Loading Data Files:**  
-The strings [batch_dfn] and [in_path] are waiting to be replaced.  
+**Loading Data Files:** The strings [batch_dfn] and [in_path] are waiting to be replaced.  
 ```matlab
 %%LOAD DATASET... 
 disp('Loading set file: [batch_dfn]...');
@@ -38,7 +37,7 @@ disp('TIME TO: LOAD DATASET...');
 toc
 ```
 
-**After string swap:** You can see that the previous [batch_dfn] and [in_path] have been exchanged out for the correct unique strings.    
+**After string swap:** Both [batch_dfn] and [in_path] have been exchanged out for their respective strings.    
 ```matlab  
 %%LOAD DATASET... 
 disp('Loading set file: datafile1.set...');
@@ -49,7 +48,7 @@ disp('TIME TO: LOAD DATASET...');
 toc
 ```
 
-**Before string swap:** The string [low_bound] is waiting to be replaced with a number.  
+**Before string swap:** The string [low_bound] is waiting to be replaced.  
 ```matlab
 %%FILTER HIGH PASS...
 disp('High pass filtering the data...');
@@ -61,7 +60,7 @@ disp('TIME TO: FILTER HIGH PASS...');
 toc
 ```
 
-**After string swap:** You can see that the previous [low_bound] has been replaced with a number .    
+**After string swap:** The previous [low_bound] has been replaced.    
 ```matlab
 %%FILTER HIGH PASS...
 disp('High pass filtering the data...');
