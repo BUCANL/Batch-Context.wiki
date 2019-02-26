@@ -1,4 +1,4 @@
-The way that Batch Context interfaces with the schedulers is through the notion of a driver. The scheduler driver is an extension of the base driver and are loaded from the "batch/exec_func" directory. Valid classes override the @ef_base_driver class and are in the form of "@ef_([0-9a-zA-Z])_driver".
+The way that Batch Context interfaces with the schedulers is through the notion of a driver. The scheduler driver is an extension of the base driver and are loaded from the "batch/exec_func" directory. Valid classes override the @ef_base_driver class and are in the form of `@ef_([0-9a-zA-Z])_driver`.
 
 Additional drivers can be created by extending the @ef_base_driver and leaving the new class folder in the same directory. It is recommended to copy any of the drivers as a starting point.
 
