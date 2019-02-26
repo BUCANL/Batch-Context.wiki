@@ -37,7 +37,8 @@ EEG = eeg_checkset( EEG );
 disp('TIME TO: LOAD DATASET...');
 toc
 ```
- * **After string swap:** You can see that the previous [batch_dfn] and [in_path] have been exchanged out for the correct unique strings.    
+
+**After string swap:** You can see that the previous [batch_dfn] and [in_path] have been exchanged out for the correct unique strings.    
 ```matlab  
 %%LOAD DATASET... 
 disp('Loading set file: datafile1.set...');
@@ -48,9 +49,7 @@ disp('TIME TO: LOAD DATASET...');
 toc
 ```
 
-**Filling in Variables:**   
- * **Before string swap:** The string [low_bound] is waiting to be replaced with a number.  
-
+**Before string swap:** The string [low_bound] is waiting to be replaced with a number.  
 ```matlab
 %%FILTER HIGH PASS...
 disp('High pass filtering the data...');
@@ -61,8 +60,8 @@ EEG = eeg_checkset( EEG );
 disp('TIME TO: FILTER HIGH PASS...');
 toc
 ```
- * **After string swap:** You can see that the previous [low_bound] has been replaced with a number .    
 
+**After string swap:** You can see that the previous [low_bound] has been replaced with a number .    
 ```matlab
 %%FILTER HIGH PASS...
 disp('High pass filtering the data...');
