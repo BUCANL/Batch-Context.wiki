@@ -5,3 +5,9 @@ High Performance Computing Consultant
 SHARCNET, Compute/Calcul Ontario  
 Brock University  
 james.desjardins@computeontario.ca
+
+**Tyler K. Collins**
+Research Assistant
+BUCANL
+Brock University
+tk11br@brocku.ca
