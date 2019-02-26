@@ -1,13 +1,7 @@
 **Terminology:**
 * **History Batch File (.htb)** is a Matlab code framework that contains all of the function calls but where all of the specific function inputs are [swap_strings]. These frameworks act as templates for your batches and they have their unique specifics modified by adjusting a batch configuration file, so they can rapidly be adjusted depending on the batch you are running.   
 * **Script (.m)** is also Matlab code but has a .m file type. It is the *History Batch File*  framework but has been successfully string swapped according to the configuration file so that its specifics are unique for each data file. These contain the actual code that Matlab will be preforming.  
-* **Pipeline** refered here to  a series of *History Batch File* scripts that are loaded in order such that the output of one is the input for the next. They can streamline what would be multiple processes into into one single batch execution.   
-
-**Example:**  
-A simple pipeline is depicted below.
-![newpipeexample](/uploads/b248378c4e9f64b2f3c8bb263a99e0b0/newpipeexample.png)
-This pipeline has 7 .htb scripts and thus makes a .m file for each script containing the unique information from each data file.
-If we were to run 1 data files through this pipeline we would automatically generate 1 x 7 = 7 unique .m scripts and run them each in succession. Locally these would be executed in matlab one at a time.  
+* **Pipeline** refered here to  a series of *History Batch File* scripts that are loaded in order such that the output of one is the input for the next. They can streamline what would be multiple processes into into one single batch execution.
 
 # Swap String  
 String swapping is an essential aspect of creating an efficient pipeline. It works by writing the .htb scripts filled with strings in [   ] brackets rather than values. The script will not be able to run on its own, but when used in conjunction with a configuration file in the batch context plugin you can rapidly create unique .m scripts for each of your data .set files. You can also adjust the script function parameters without permanently changing the code. 
