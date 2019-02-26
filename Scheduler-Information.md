@@ -1,8 +1,3 @@
-**Table of Contents**
-
-[[_TOC_]]
-# Scheduler Drivers
-
 The way that we interface with the schedulers is through a scheduler driver. The scheduler driver is an extension of the base driver and are loaded from the 
 `batch > exec_func` directory. Valid classes override the @ef_base_driver class and are in the form of `@ef_([0-9a-zA-Z])_driver` the name that shows in pop_run_htb is the capture group in the expression. You may add more drivers by extending the @ef_base_driver and leaving the new class folder in the same directory. You may copy any of the drivers as a starting point.
 
