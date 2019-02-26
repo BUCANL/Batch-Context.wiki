@@ -1,21 +1,4 @@
-**Tutorial Navigation**:
-[1]
-[[2]](tutorial-design)
-[[3]](tutorial-creating-htb-files)
-[[4]](tutorial-creating-config-files)
-[[5]](tutorial-creating-a-context-configuration-file)
-[[6]](tutorial-running-locally)
-[[7]](tutorial-running-remotely)
-[[8]](tutorial-completed-pipeline)
-
-**Tables of Contents**
-
-[[_TOC_]]
-
-# Introduction to Pipeline
-This documentation provides a step-by-step pipeline creation tutorial. We hope that it will be useful but understand there may be bugs or incompatibilities. Please remember to contact us if you [find any bug](https://git.sharcnet.ca/bucanl_eeglab_extensions/batch_context/issues) with the documentation or an issue with the core plugin itself.
-
-# Dependencies
+stuff
 
 ## Matlab
 Batch Context in its current format requires Matlab for the GUI portion. However, most features of Batch Context are written with Octave compatibility in mind. Batch Context is tested and working in the two versions of Matlab we have available in our Lab. We will make an effort to support any newer version of Matlab. Please make an issue in our 
