@@ -27,5 +27,5 @@ All of these components will need to be selected and/or loaded into the main bat
 ## Reference and Help
 * [Built-in String Swaps](built‐in-string-swaps)
 * [Advanced String Swaps](advanced-string-swapping)
-* [Operating Systems](operating-systems)
+* [Dependencies](dependencies)
 * [Contacting Us](contacting-us)
