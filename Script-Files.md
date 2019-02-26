@@ -23,7 +23,7 @@ You can have any number of swap strings and for any type of variable, as the str
 
 ***  
 
-## Looking into the Example Further
+## Example
 Below is the code representing the graphic above. As you can see the [strings] have been replaced with the correct 'strings' or values. The first example is switching out for a string and the second is when switching out for a numeric.  
 **Loading Data Files:**  
  * **Before string swap:** The strings [batch_dfn] and [in_path] are waiting to be replaced.  
