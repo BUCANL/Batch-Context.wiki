@@ -1,17 +1,18 @@
-**Terminology:**
-* **History Batch File (.htb)** is a Matlab code framework that contains all of the function calls but where all of the specific function inputs are [swap_strings]. These frameworks act as templates for your batches and they have their unique specifics modified by adjusting a batch configuration file, so they can rapidly be adjusted depending on the batch you are running.   
-* **Script (.m)** is also Matlab code but has a .m file type. It is the *History Batch File*  framework but has been successfully string swapped according to the configuration file so that its specifics are unique for each data file. These contain the actual code that Matlab will be preforming.  
-* **Pipeline** refered here to  a series of *History Batch File* scripts that are loaded in order such that the output of one is the input for the next. They can streamline what would be multiple processes into into one single batch execution.
+History Batch Files (.htb) are a Matlab framework created for Batch Context that contain function calls, where specific function inputs are controlled by Swap Strings. This framework acts as a template for batches of tasks and have their unique properties modified by a respective batch configuration file.
 
-# Swap String  
-String swapping is an essential aspect of creating an efficient pipeline. It works by writing the .htb scripts filled with strings in [   ] brackets rather than values. The script will not be able to run on its own, but when used in conjunction with a configuration file in the batch context plugin you can rapidly create unique .m scripts for each of your data .set files. You can also adjust the script function parameters without permanently changing the code. 
-Below we have a .htb pipeline script that is looking for 5 swap string inputs; 4 from the custom configuration file and 1 from the dataset file name. The  configuration swap string  should look like this:
+## Swap String  
+String swapping is the engine which drives Batch Context. It can be conceptualized as a typical "Find and Replace" from programs like Microsoft Word, but for function inputs. Swap Strings are signaled by a unique indentifier wrapped in square brackets, as seen in the code snippet below.
+
 ```
     [in_path],analysis/data/1_init
     [low_bound],.1
     [high_bound],30
     [out_path],analysis/data/2_preproc
 ```
+
+ It works by writing the .htb scripts filled with strings in [   ] brackets rather than values. The script will not be able to run on its own, but when used in conjunction with a configuration file in the batch context plugin you can rapidly create unique .m scripts for each of your data .set files. You can also adjust the script function parameters without permanently changing the code. 
+Below we have a .htb pipeline script that is looking for 5 swap string inputs; 4 from the custom configuration file and 1 from the dataset file name. The  configuration swap string  should look like this:
+
 The swap string [batch_dfn] is one of a few special strings as it automatically takes its information from the loaded data set files.     
 ![newstrswap](/uploads/9f8d8151adde97d5ddc8979eb612067c/newstrswap.png)
 When these .m files are executed in matlab they will perform the code that is now complete.
