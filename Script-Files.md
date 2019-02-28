@@ -1,17 +1,18 @@
-History Batch Files (.htb) are a Matlab framework created for Batch Context that contain function calls, where specific function inputs are controlled by Swap Strings. This framework acts as a template for batches of tasks and have their unique properties modified by a respective batch configuration file.
+History Batch Files (.htb) are a Matlab framework created for Batch Context that contain function calls, where specific function inputs are controlled by String Swaps. This framework acts as a template for batches of tasks and have their unique properties modified by a respective batch configuration file.
 
-## Swap String  
-String swapping is the engine which drives Batch Context. It can be conceptualized as a typical "Find and Replace" from programs like Microsoft Word, but for function inputs. Swap Strings are signaled by a unique indentifier wrapped in square brackets, as seen in the code snippet below.
+## String Swap
+String swapping is the engine which drives Batch Context. It can be conceptualized as a "Find and Replace" from programs like Microsoft Word, but for function inputs. Swap Strings are signaled by a unique indentifier wrapped in square brackets, as seen in the code snippet below.
 
 ```
-    [in_path],analysis/data/1_init
-    [low_bound],.1
-    [high_bound],30
-    [out_path],analysis/data/2_preproc
+    [in_path], analysis/data/1_init
+    [low_bound], .1
+    [high_bound], 30
+    [out_path], analysis/data/2_preproc
 ```
 
- It works by writing the .htb scripts filled with strings in [   ] brackets rather than values. The script will not be able to run on its own, but when used in conjunction with a configuration file in the batch context plugin you can rapidly create unique .m scripts for each of your data .set files. You can also adjust the script function parameters without permanently changing the code. 
-Below we have a .htb pipeline script that is looking for 5 swap string inputs; 4 from the custom configuration file and 1 from the dataset file name. The  configuration swap string  should look like this:
+The strength of this system is that it offloads the potentially difficult job of managing parameter values to a secondary file without needing to modify important script files.
+
+Swap Strings come in two forms. Firstly, built-in string swaps that are available to every single HTB regardless of config, as outlined on the [Built‐in String Swaps](Built‐in-String-Swaps) page.
 
 The swap string [batch_dfn] is one of a few special strings as it automatically takes its information from the loaded data set files.     
 ![newstrswap](/uploads/9f8d8151adde97d5ddc8979eb612067c/newstrswap.png)
@@ -25,7 +26,7 @@ You can have any number of swap strings and for any type of variable, as the str
 ***  
 
 ## Example
-Below are two examples illustrating the string swap process as outlined above.
+Below are two examples illustrating the string swap process with a built-in replace and a user defined string swap.
 
 **Loading Data Files:** The strings [batch_dfn] and [in_path] are waiting to be replaced.  
 ```matlab
