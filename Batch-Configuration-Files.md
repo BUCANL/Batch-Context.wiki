@@ -3,10 +3,6 @@ There needs to be a unique batch config file (*.cfg) created for each script in 
  * *File -> Batch -> Batch Configuration*  
 ![newbatchclipped](/uploads/a1b917166c73b03ae7a020e94f789ac9/newbatchclipped.png)
 
-## Editing  
-You can create a new or edit and old batch config in this user interface. To load existing batch files click on the `| Get Batch Config File Names |` button.  This interface allows you to look at, and edit, multiple config files at once. This helps you visualize the pipeline order, and ensure that every script you are using has a designated configuration file for it. If you are loading you can adjust the order of the files by changing the names of them in the the load window. If you do not change anything they will be loaded alphabetically. You will need to fill out a number of fields depending on whether you will be running the job locally or remotely.  
-![editconfigbuttons](/uploads/15cfea01e62161d13011548c19254ffe/editconfigbuttons.png)
-
 ## Batch Config Fields
 
 * Execution Function (exec_func)
