@@ -10,7 +10,7 @@ There needs to be a unique batch config file (*.cfg) created for each script in 
 * Execution Function (exec_func)
   * Specifies the execution function this is generated from a list of installed execution function/scheduler plugins. See [scheduler plugins](scheduler-plugins) for more details.
 * Replace String (replace_string)
-  * User supplied string-swap variables. Uses the format of [key],value with each set separated by new lines. Some defaults are supplied and can be seen in [builtin string-swaps](builtin-string-swaps)
+  * User supplied string-swap variables. Uses the format of [key],value with each set separated by new lines. Some defaults are supplied and can be seen in [builtin string-swaps](built‐in-string-swaps)
 * Order (order)
   * Specifies the running order of the scripts for each data file. Takes the form of '['a [b ...]']' where a is the current order number, b and any following are the jobs that a is dependent on.
 * Session Initialization (session_init)
