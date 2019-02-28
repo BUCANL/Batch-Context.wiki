@@ -1,4 +1,4 @@
-Batch Context can be typically be installed via the two following ways outlined below.
+Batch Context can typically be installed via the two following ways outlined below.
 
 ### Using Git
 Navigate to your EEGLAB folder, then follow the code snippet below.
