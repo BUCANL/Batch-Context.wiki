@@ -17,7 +17,7 @@ String Swaps come in two forms. Firstly, built-in String Swaps that are availabl
 All String Swaps adhere to the customization outlined in the [Advanced String Swapping](Advanced-String-Swapping) page.
 
 ## Example
-Below are two examples illustrating the string swap process with a built-in replace and a user defined string swap.
+Below are two examples illustrating the String Swap process. The first uses a built-in String Swap, while the second uses a swap from an imagined outside configuration file.
 
 **Loading Data Files:** The strings [batch_dfn] and [in_path] are waiting to be replaced.  
 ```matlab
