@@ -1,3 +1,5 @@
+**THIS PAGE IS UNDER CONSTRUCTION**
+
 There needs to be a unique batch config file (*.cfg) created for each script in the pipeline. Batch config files are not dependent on the project or the user.  
 :so: Only create one local and one remote file for each script. To get started go to:  
  * *File -> Batch -> Batch Configuration*  
