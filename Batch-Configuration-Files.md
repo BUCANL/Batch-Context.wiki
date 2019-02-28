@@ -8,7 +8,7 @@ There needs to be a unique batch config file (*.cfg) created for each script in 
 ## Batch Config Fields
 
 * Execution Function (exec_func)
-  * Specifies the execution function this is generated from a list of installed execution function/scheduler plugins. See [scheduler plugins](scheduler-plugins) for more details.
+  * Specifies the execution function this is generated from a list of installed execution function/scheduler plugins. See [scheduler plugins](scheduler-information) for more details.
 * Replace String (replace_string)
   * User supplied string-swap variables. Uses the format of [key],value with each set separated by new lines. Some defaults are supplied and can be seen in [builtin string-swaps](built‐in-string-swaps)
 * Order (order)
