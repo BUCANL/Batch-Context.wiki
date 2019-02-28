@@ -11,7 +11,7 @@ remote server addresses and facilitates working with remote environments.
 * Submit jobs with dynamic resource parameters that optimize resource allocation leading to lower queue times in competitive resource allocation environments
 
 ## Video Tutorials
-The two videos below are strong recommended as a starting place for all Batch Context users as they illustrate GUI usage inside of EEGLAB.
+The two videos below are strongly recommended as a starting place for all Batch Context users as they illustrate GUI usage inside of EEGLAB.
 * [Creating and running local htb files](https://www.youtube.com/watch?v=KKuX-k5hF1A)
 * [Remote job submission and parameter configuration](https://www.youtube.com/watch?v=32axMVYFFBA)
  
