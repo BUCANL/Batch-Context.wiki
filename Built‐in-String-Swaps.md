@@ -1,26 +1,24 @@
 Each string swap label listed below is available to use in every htb file by default without modifying configuration files:
 
 * batch_dfn
-   * data file name
+   * Data file name
 * batch_dfp
-   * data file path
+   * Data file path
 * mfile_name
-   * name of mfile as specified by mfile_name in batch config
+   * Name of mfile as specified by mfile_name in respective config file
 * batch_cd
-   * current directory on local submission machine, avoid usage, for a remote current directory,use `cd` in scripts instead
+   * Current directory on local submission machine, avoid usage. Use `cd` in scripts instead
 * log
-   * log directory as specified in batch context
-* local_project
-   * Likely the same as batch_cd, however is the local_project as specified in batch_context
+   * Log directory as specified in respective config file
 * local_dependency
-   *  as specified in batch_context
+   *  Taken from respective config file
 * remote_project_archive
-   *  as specified in batch_context
+   *  Taken from respective config file
 * remote_project_work
-   *  as specified in batch_context
+   *  Taken from respective config file
 * remote_dependency
-   *  as specified in batch_context
+   *  Taken from respective config file
 * mount_archive
-   *  as specified in batch_context
+   *  Taken from respective config file
 * mount_work
-   *  as specified in batch_context
+   *  Taken from respective config file
