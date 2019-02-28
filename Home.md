@@ -16,7 +16,7 @@ The two videos below are strongly recommended as a starting place for all Batch 
 * [Remote job submission and parameter configuration](https://www.youtube.com/watch?v=32axMVYFFBA)
  
 ## Getting Started
-Running batch context typically requires the following properties
+Running batch context typically requires the following properties:
 1. [Installation](installation)
 2. Data Files  
 3. [Context Configuration Files](context-configuration-files)
