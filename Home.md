@@ -21,7 +21,7 @@ Running batch context typically requires the following properties:
 2. Data Files  
 3. [Context Configuration Files](context-configuration-files)
 4. [History Template Batch Files](script-files)
-5. [Batch Configuration Files](batch-configuration-files-cfg)
+5. [Batch Configuration Files](Batch-Configuration-Files)
  
 All of these components will need to be selected and/or loaded into the main batch context user interface before the batch can be executed. Running your data files in a batch is an effective way to execute scripted pipelines, modules or procedures on large sets of data files.  
 
