@@ -1,12 +1,6 @@
-**THIS PAGE IS UNDER CONSTRUCTION**
-
-There needs to be a unique batch config file (*.cfg) created for each script in the pipeline. Batch config files are not dependent on the project or the user.  
-:so: Only create one local and one remote file for each script. To get started go to:  
- * *File -> Batch -> Batch Configuration*  
-![newbatchclipped](/uploads/a1b917166c73b03ae7a020e94f789ac9/newbatchclipped.png)
+Batch configuration files (also *.cfg) are the local configurations created for each HTB script. The following section outlines the various fields that an individual configuration can possess.
 
 ## Batch Config Fields
-
 * Execution Function (exec_func)
   * Specifies the execution function this is generated from a list of installed execution function/scheduler plugins. See [scheduler plugins](scheduler-information) for more details.
 * Replace String (replace_string)
