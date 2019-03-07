@@ -28,7 +28,7 @@ All of these components will need to be selected and/or loaded into the main bat
 ## Reference and Help
 * [Built-in String Swaps](built‐in-string-swaps)
 * [Advanced String Swaps](advanced-string-swapping)
-* [Function Reference](functions)
+* [Function Reference](Function-Reference)
 * [Scheduler Information](scheduler-information)
 * [Dependencies](dependencies)
 * [Contacting Us](contacting-us)
