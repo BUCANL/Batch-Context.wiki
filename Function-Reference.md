@@ -30,7 +30,7 @@ The functions used in this extension can be summarised into two categories: **Ba
   * **ef_current_base.m**
     * Execute the batch pipeline defined by the current level of the job_struct structure created by pop_runhtb in the current base workspace.
   * **ef_exec_str.m**
-    * **NEEDS DESCRIPTION**
+    * This function generates the unique *.m files for each data file in the batch out of the template *.htb file by replacing all the string swaps specified in the config file. It also generates a string based on the config parameters to submit the remote job(s).
   * **ef_gen_m.m**
     * Based on job_struct parameters this function builds the *.m file that will be executed as a batch pipeline. This function is used on any job_struct cell whose software field is set to Octave, Matlab or None.
   * **ef_get_eegdims.m**
