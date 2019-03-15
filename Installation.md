@@ -4,7 +4,7 @@ Batch Context can typically be installed via the two following ways outlined bel
 Navigate to your EEGLAB folder, then follow the code snippet below.
 ```bash
 cd plugins
-git clone 'git clone https://github.com/BUCANL/Batch-Context.git'
+git clone https://github.com/BUCANL/Batch-Context.git
 ```
 Your next launch of EEGLAB should now possess Batch Context.
 
