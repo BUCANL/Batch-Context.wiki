@@ -5,8 +5,8 @@ String swapping is the engine which drives Batch Context. It can be conceptualiz
 
 ```
     [in_path], analysis/data/1_init
-    [low_bound], .1
-    [high_bound], 30
+    [low_bound_hz], .1
+    [high_bound_hz], 30
     [out_path], analysis/data/2_preproc
 ```
 
