@@ -1,19 +1,19 @@
-The Batch Context plugin relies on two types of configuration files in order to correctly handle the job batch. The first is a Context Configuration file. This is a text file that specifies local and remote directories and system communications. It is unique to the user and the project. Users should create a new context configuration for each project. Context configuration are to be saved as text files. This will make them easy to work with in the future. Context configuration files are typically given the file 'cfg' file extension.
+The Batch Context plugin relies on two types of configuration files in order to correctly handle the job batch. The first is a Context Configuration file. This is a text file that specifies local and remote directories and system communications. It is unique to the user and the project. Users should create a new context configuration for each project. Context configuration files are to be saved as text files. This will make them easy to work with in the future. Context configuration files are typically given the file '.cfg' file extension.
 
 To begin creation of a new context configuration in the EEGLAB main figure, go to:  
  * *File -> Batch -> Context Configuration*
 
-From this menu you can either manually fill each field as necessary, or load a previously defined configuration via the 'Load context config' button.
+From this menu you can either manually fill in each field as necessary, or load a previously defined configuration via the 'Load context config' button.
 
 A detailed description of each of the fields can be found below:   
 
 ### Required for All Jobs:
 
 **Log Path**  
-* This is the directory location of your log folder. The log folder is used to collect the intermediate scripts created and used for each file, as well as  collecting any error messages.      
+* This is the directory location of your log folder. The log folder is used for storing the intermediate scripts which are generated and run for each file, as well as logging the output and any error messages.      
 
 **Project Root Directory**  
-* Directory location of your project folder. To be set on an individual basis. 
+* This is the directory location of your local project folder. It is to be set on an individual basis. This can be an absolute or relative path, so if your current folder in MATLAB is already set to your root project directory, you may leave this field blank.
 
 **Dependency Root Directory**  
 * This is the directory location of your project dependencies. These include EEGLAB and any relevant plugins.
@@ -36,13 +36,13 @@ A detailed description of each of the fields can be found below:
 * This is the address to the path where necessary files (e.g. the EEGLAB file distribution) are located for access by the compute nodes. Typically this folder is included within each project's file distribution but it can also be a central location shared among several projects.
 
 **Archive Mount Directory**  
-* This is the local path where the remote archive directory can be mounted (e.g. using sshfs). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [Local_project] is empty.
+* This is the local path where the remote archive directory can be mounted (e.g. using sshfs). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [local_project] is empty.
 
 **Work Mount Directory**  
 *  This is the local path where the remote work directory can be mounted (e.g. using sshfs). Relative paths are prefixed with [local_project] or the current working directory (pwd) if [local_project] is empty.  
 
 **Miscellaneous Locations**  
-* This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup],/media/user/external/backup/project_name]').
+* This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup] /media/user/external/backup/project_name').
 
 ### Optional Settings:
 
