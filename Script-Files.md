@@ -12,7 +12,7 @@ String swapping is the engine which drives Batch Context. It can be conceptualiz
 
 The strength of this system is that it offloads the potentially difficult job of managing parameter values to a secondary file without needing to modify important script files.
 
-String Swaps come in two forms. Firstly, built-in String Swaps that are available to every single HTB regardless of config, as outlined on the [Built‐in String Swaps](Built‐in-String-Swaps) page. Secondly, user created String Swaps as shown in the above code snippet.
+String Swaps come in two forms. The first form is built-in String Swaps that are available to every single HTB regardless of config, as outlined on the [Built‐in String Swaps](Built‐in-String-Swaps) page. The second form is user created String Swaps as shown in the above code snippet.
 
 All String Swaps adhere to the customization outlined in the [Advanced String Swapping](Advanced-String-Swapping) page.
 
@@ -21,18 +21,18 @@ Creation of configuration files containing String Swaps are outlined in the [Bat
 ## Example
 Below are two examples illustrating the String Swap process. The first uses a built-in String Swap, while the second uses a swap from an imagined outside configuration file.
 
-**Loading Data Files:** The strings [batch_dfn] and [in_path] are waiting to be replaced.  
+**Loading Data Files:** The strings [batch_dfn] and [batch_dfp] are waiting to be replaced.  
 ```matlab
 %%LOAD DATASET... 
 disp('Loading set file: [batch_dfn]...');
 tic;
-EEG = pop_loadset('filename','[batch_dfn]','filepath','[in_path]');
+EEG = pop_loadset('filename','[batch_dfn]','filepath','[batch_dfp]');
 EEG = eeg_checkset( EEG );
 disp('TIME TO: LOAD DATASET...');
 toc
 ```
 
-**After string swap:** Both [batch_dfn] and [in_path] have been exchanged out for their respective strings.    
+**After string swap:** Both [batch_dfn] and [batch_dfp] have been exchanged out for their respective strings.    
 ```matlab  
 %%LOAD DATASET... 
 disp('Loading set file: datafile1.set...');
@@ -43,7 +43,7 @@ disp('TIME TO: LOAD DATASET...');
 toc
 ```
 
-**Before string swap:** The string [low_bound] is waiting to be replaced.  
+**Before string swap:** The string [low_bound_hz] is waiting to be replaced.  
 ```matlab
 %%FILTER HIGH PASS...
 disp('High pass filtering the data...');
@@ -55,7 +55,7 @@ disp('TIME TO: FILTER HIGH PASS...');
 toc
 ```
 
-**After string swap:** The previous [low_bound] has been replaced.    
+**After string swap:** The previous [low_bound_hz] has been replaced.    
 ```matlab
 %%FILTER HIGH PASS...
 disp('High pass filtering the data...');
