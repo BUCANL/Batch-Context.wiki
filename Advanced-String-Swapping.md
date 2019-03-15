@@ -3,7 +3,10 @@ This page introduces three examples of string swapping use cases that are useful
 # Within a String
  * Config contains: ```fav_color,'red'```  
  * Script has: ```disp(['my favourite color is: ' [fav_color] ]);```  
- * Script generated: ```disp(['my favourite color is: ' 'red'  ]);```  
+ * Script generated: ```disp(['my favourite color is: ' 'red'  ]);```
+ * Alternate method: ```fav_color,red``` (no quotes around 'red')
+ * Script has: ```disp(['my favourite color is: ' '[fav_color]' ]);``` (quotes around '[fav_color]')  
+ * Script generated: ```disp(['my favourite color is: ' 'red'  ]);``` 
 
 # Substring Indexing
  * File Name is , ```Subject_1_John_Doe_GoNoGoTask.set```  
