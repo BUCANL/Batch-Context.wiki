@@ -7,7 +7,7 @@ Each string swap label listed below is available to use in every htb file by def
 * [batch_hfn]
     * *.htb file name
 * [batch_hfp]
-      *.htb file path
+    * *.htb file path
 * [mfile_name]
    * Name of mfile as specified by mfile_name in respective config file
 * [batch_cd]
