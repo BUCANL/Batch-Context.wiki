@@ -1,4 +1,4 @@
-This page outlines the various dependencies used throughout Bash Context.
+This page outlines the various dependencies used throughout Batch Context.
 
 ## Operating System
 Use of Batch Context is supported across all major operating systems.
