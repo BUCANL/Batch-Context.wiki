@@ -102,6 +102,4 @@ The functions used in this extension can be summarised into two categories: **Ba
 
 *** 
 
-*Updated/Verified by Mike Cichonski on 2019-03-15*
-
 [ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki) 
