@@ -9,7 +9,7 @@
 **Dependency Root Directory**  
 * This is the directory location of your project dependencies. These include EEGLAB and any relevant plugins.
 
-# Only Required for Remote Jobs:
+# Required for Remote Jobs:
 
 **Username for the Remote Host**  
 * Username for your remote host.
