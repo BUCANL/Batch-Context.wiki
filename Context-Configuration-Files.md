@@ -1,13 +1,4 @@
-The Batch Context plugin relies on two types of configuration files in order to correctly handle the job batch. The first is a Context Configuration file. This is a text file that specifies local and remote directories and system communications. It is unique to the user and the project. Users should create a new context configuration for each project. Context configuration files are to be saved as text files. This will make them easy to work with in the future. Context configuration files are typically given the file '.cfg' file extension.
-
-To begin creation of a new context configuration in the EEGLAB main figure, go to:  
- * *File -> Batch -> Context Configuration*
-
-From this menu you can either manually fill in each field as necessary, or load a previously defined configuration via the 'Load context config' button.
-
-A detailed description of each of the fields can be found below:   
-
-### Required for All Jobs:
+# Required for All Jobs:
 
 **Log Path**  
 * This is the directory location of your log folder. The log folder is used for storing the intermediate scripts which are generated and run for each file, as well as logging the output and any error messages.      
@@ -18,7 +9,7 @@ A detailed description of each of the fields can be found below:
 **Dependency Root Directory**  
 * This is the directory location of your project dependencies. These include EEGLAB and any relevant plugins.
 
-### Only Required for Remote Jobs:
+# Only Required for Remote Jobs:
 
 **Username for the Remote Host**  
 * Username for your remote host.
@@ -44,10 +35,7 @@ A detailed description of each of the fields can be found below:
 **Miscellaneous Locations**  
 * This field allows the user to add new location names and addresses. The inputs are expected to be key strings and address/paths of other places (e.g. '[external_backup] /media/user/external/backup/project_name').
 
-### Optional Settings:
+# Optional Settings:
 
 **System Variables**
 * System variables are custom system commands you can quickly make using the other context configuration variables. These are strings that will have key strings swapped and then made available for editing before being passed to the "system" command for execution in the system terminal.
-
-## Saving
-Once you have filled out all of the fields click on the **Save As** button to save the file. When running a job in the future, you can simply load this file and it will populate the required fields.
