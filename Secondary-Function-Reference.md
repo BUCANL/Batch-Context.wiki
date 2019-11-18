@@ -38,15 +38,11 @@ Java must be enabled for this fuction to work properly.
 Demonstrates how to use the property pane.
 
 See also: PropertyGrid
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## s = var2str(value)
 ```
 Textual representation of any MatLab value.
-
-Copyright 2009 Levente Hunyadi
 ```
 
 ## value = nestedfetch(obj, name)
@@ -70,8 +66,6 @@ Example:
    disp(value);  prints 23
 
 See also: nestedassign
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## jclass = javaclass(mtype, ndims)
@@ -86,8 +80,6 @@ ndims:
    the number of dimensions of the MatLab data type
 
 See also: class
-
-Copyright 2009-2010 Levente Hunyadi
 ```
 
 ## helpdialog(obj)
@@ -103,15 +95,11 @@ helpdialog(obj)
    gives help on the MatLab object obj
 
 See also: helptext, msgbox
-
-Copyright 2008-2010 Levente Hunyadi
 ```
 
 ## array = arrayfilter(fun, array)
 ```
 Filter elements of array that meet a condition.
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## list = javaArrayList(array)
@@ -127,8 +115,6 @@ list:
    a java.util.ArrayList instance
 
 See also: javaArray
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## example_matrixeditor
@@ -136,8 +122,6 @@ Copyright 2010 Levente Hunyadi
 Demonstrates how to use the matrix editor.
 
 See also: MatrixEditor
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## text = helptext(obj)
@@ -146,8 +130,6 @@ Help text associated with a function, class, property or method.
 Spaces are removed as necessary.
 
 See also: helpdialog
-
-Copyright 2008-2010 Levente Hunyadi
 ```
 
 ## ind = strsetmatch(strset, struniversal)
@@ -165,8 +147,6 @@ Output arguments:
 ind:
    a logical vector of which elements of the universal set are found in
    the particular set
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## strings = strsplit(string, adjoiner)
@@ -180,16 +160,12 @@ adjoiner:
    string separating each neighboring element
 
 See also: pg_strjoin
-
-Copyright 2008-2009 Levente Hunyadi
 ```
 
 ## obj = constructor(obj, varargin)
 ```
 Sets public properties of a MatLab object using a name-value list.
 Properties are traversed in the order they occur in the class definition.
-
-Copyright 2008-2009 Levente Hunyadi
 ```
 
 ## h = findobjuser(fcn, tag)
@@ -206,8 +182,6 @@ tag (optional):
    a string tag to restrict the set of controls to investigate
 
 See also: findobj
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## example_propertyeditor
@@ -215,8 +189,6 @@ Copyright 2010 Levente Hunyadi
 Demonstrates how to use the property editor.
 
 See also: PropertyEditor
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## string = pg_strjoin(adjoiner, strings)
@@ -230,8 +202,6 @@ strings:
    a cell array of strings to join
 
 See also: strsplit, cell2mat
-
-Copyright 2008-2009 Levente Hunyadi
 ```
 
 ## obj = nestedassign(obj, name, value)
@@ -259,8 +229,6 @@ Example:
    disp(obj.surface.nested);  prints 23
 
 See also: nestedfetch
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## values = getclassfield(objects, field)
@@ -268,8 +236,6 @@ Copyright 2010 Levente Hunyadi
 Field value of each object in an array or cell array.
 
 See also: getfield
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## arr = javaStringArray(str)
@@ -285,8 +251,6 @@ arr:
    a java.lang.String array instance (i.e. java.lang.String[])
 
 See also: javaArray
-
-Copyright 2009-2010 Levente Hunyadi
 ```
 
 ## dependent = getdependentproperties(obj)
@@ -294,8 +258,6 @@ Copyright 2009-2010 Levente Hunyadi
 Publicly accessible dependent properties of an object.
 
 See also: meta.property
-
-Copyright 2010 Levente Hunyadi
 ```
 
 ## job_struct=rsub_sys(job_struct, driver, sshfm_opts)
