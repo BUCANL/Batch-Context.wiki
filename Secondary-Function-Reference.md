@@ -24,36 +24,14 @@ Required Inputs:
 Notes: This file is only called by eeglab.m at start time.
 
 See also: eeglab(), pop_runhtb()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by James A. Desjardins with contributions from 
-Allan Campopiano and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
-
 ```
 
 ## [Password, UserName] = passwordEntryDialog(varargin)
-Documentation needed.
+```
+
+Create a password entry dialog for entering a password that is visibly hidden.
+Java must be enabled for this fuction to work properly.
+```
 
 ## example_propertygrid
 ```
@@ -96,9 +74,6 @@ See also: nestedassign
 Copyright 2010 Levente Hunyadi
 ```
 
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/PropertyGridField.m
-No functions found.
-
 ## jclass = javaclass(mtype, ndims)
 ```
 Return java.lang.Class instance for MatLab type.
@@ -114,9 +89,6 @@ See also: class
 
 Copyright 2009-2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/JidePropertyGridField.m
-No functions found.
 
 ## helpdialog(obj)
 ```
@@ -134,9 +106,6 @@ See also: helptext, msgbox
 
 Copyright 2008-2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/SampleObject.m
-No functions found.
 
 ## array = arrayfilter(fun, array)
 ```
@@ -161,12 +130,6 @@ See also: javaArray
 
 Copyright 2010 Levente Hunyadi
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/PropertyType.m
-No functions found.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/MatrixEditor.m
-No functions found.
 
 ## example_matrixeditor
 ```
@@ -256,9 +219,6 @@ See also: PropertyEditor
 Copyright 2010 Levente Hunyadi
 ```
 
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/Contents.m
-No functions found.
-
 ## string = pg_strjoin(adjoiner, strings)
 ```
 Concatenates a cell array of strings.
@@ -303,21 +263,6 @@ See also: nestedfetch
 Copyright 2010 Levente Hunyadi
 ```
 
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/SampleNestedObject.m
-No functions found.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/PropertyGrid.m
-No functions found.
-
-## result = objectEDT(constructor, varargin)
-Documentation needed.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/PropertyEditor.m
-No functions found.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/PropertyGrid/UIControl.m
-No functions found.
-
 ## values = getclassfield(objects, field)
 ```
 Field value of each object in an array or cell array.
@@ -353,69 +298,6 @@ See also: meta.property
 Copyright 2010 Levente Hunyadi
 ```
 
-## ssh2_struct = scp_simple_put(hostname, username, password, localFilename, remotePath, localPath, remoteFilename)
-Documentation needed.
-
-## ssh2_struct = scp(ssh2_struct)
-Documentation needed.
-
-## ssh2_struct = sftp_simple_get(hostname, username, password, remoteFilename, localPath, remotePath)
-Documentation needed.
-
-## ssh2_struct = sftp_get(ssh2_struct, remoteFilename, localPath, remotePath)
-Documentation needed.
-
-## ssh2_struct = ssh2(ssh2_struct, arg2, arg3, arg4, arg5)
-Documentation needed.
-
-## ssh2_struct = scp_put(ssh2_struct, localFilename, remotePath, localPath, remoteFilename)
-Documentation needed.
-
-## ssh2_struct = scp_get(ssh2_struct, remoteFilename, localPath, remotePath)
-Documentation needed.
-
-## ssh2_struct = sftp_put(ssh2_struct, localFilename, remotePath, localPath, remoteFilename)
-Documentation needed.
-
-## ssh2_struct = ssh2_config_publickey(hostname, username, pemFile, pemFilePassword, port)
-Documentation needed.
-
-## [ssh2_struct, command_result] = ssh2_command(ssh2_struct, command, enableprint)
-Documentation needed.
-
-## ssh2_struct = sftp(ssh2_struct)
-Documentation needed.
-
-## [command_result] = ssh2_command_response(ssh2_struct)
-Documentation needed.
-
-## ssh2_struct = ssh2_main(ssh2_struct)
-Documentation needed.
-
-## ssh2_struct = scp_simple_get(hostname, username, password, remoteFilename, localPath, remotePath)
-Documentation needed.
-
-## ssh2_struct = ssh2_setup(ssh2_struct)
-Documentation needed.
-
-## ssh2_struct = ssh2_config(hostname, username, password, port)
-Documentation needed.
-
-## ssh2_struct = sftp_simple_put(hostname, username, password, localFilename, remotePath, localPath, remoteFilename)
-Documentation needed.
-
-## command_result = ssh2_simple_command(hostname, username, password, command, enableprint)
-Documentation needed.
-
-## ssh2_struct = ssh2_close(ssh2_struct)
-Documentation needed.
-
-## ssh2_regression_testing()
-Documentation needed.
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/external/ssh2_v2_m1_r6/examples/ssh2_examples.m
-No functions found.
-
 ## job_struct=rsub_sys(job_struct, driver, sshfm_opts)
 ```
 rsub_sys() - Submits the batch pipeline defined by job_struct structure 
@@ -441,27 +323,6 @@ Notes:
   "Remote submit communication method" is set to "system".
 
 See also: pop_runhtb()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts, and
-Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## dimensions = ef_get_eegdims(dfpath, dfname)
@@ -479,33 +340,12 @@ Inputs:
 
 Outputs:
   dimensions - struct with 'channels' and 'samples' members
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mike Cichonski
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## cellstrexec = get_valid_exec_func()
 ```
 This function serves as a helper function by generating a list of
 all valid batch context drivers.
-
 ```
 
 ## job_struct=ef_current_base(job_struct)
@@ -528,26 +368,6 @@ Notes:
   workspace when the batch_config.exec_func is set to ef_current_base.
 
 See also: pop_runhtb()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## job_struct=ef_exec_str(job_struct)
@@ -568,30 +388,11 @@ Outputs:
   job_struct  = updated intput.
 
 See also: pop_runhtb(), ef_current_base(), ef_sqsub()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## job_struct = ef_gen_m(job_struct)
 ```
+
 ef_gen_m() - Based on job_struct parameters this function builds the *.m
 file that will be executed as a batch pipeline. This function is used on any
 job_struct cell whose software field is set to Octave, Matlab or None.
@@ -608,38 +409,14 @@ Outputs:
   job_struct  = updated intput.
 
 See also: pop_runhtb(), ef_current_base(), ef_sqsub()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts, and
-Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
+
 
 ## [ mfile_name ] = mfile_name_gen(mfile_name, datafname, histfname, job_name)
 ```
 This function serves as a helper function that offloads the
 generation of the file names for given tasks submitted by batch context.
-
 ```
-
-## Face13/derivatives/BIDS-Lossless-EEG/code/dependencies/eeglab_lossless/plugins/batch_context/batch/exec_func/octave_exit_wrapper.m
-No functions found.
 
 ## obj = ef_qsub_grid_driver()
 ```
@@ -655,26 +432,6 @@ Outputs:
 See also:
   @ef_qsub_driver/format_scheduler
   @ef_qsub_driver/read_jobs
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02
-
 ```
 
 ## out = read_jobs(~, result_str)
@@ -695,26 +452,6 @@ Outputs:
 
 See also:
   pop_runhtb
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = format_scheduler(~, job_spec)
@@ -736,26 +473,6 @@ Outputs:
 
 See also:
   @ef_base_driver/submit_line
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = read_jobs(driver, str)
@@ -775,26 +492,6 @@ Outputs:
 
 See also:
   pop_runhtb
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = format_scheduler(~, ~)
@@ -816,26 +513,6 @@ Outputs:
 
 See also:
   @ef_base_driver/submit_line
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## obj = ef_base_driver()
@@ -855,26 +532,6 @@ See also:
   @ef_base_driver/make_job_dir
   @ef_base_driver/read_jobs
   @ef_base_driver/submit_line
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## outstr = submit_line(drive, tjob, data_filename_index, waitlist)
@@ -901,26 +558,6 @@ Outputs:
 
 See also:
   pop_runhtb
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## job = make_job_dir(drive, job)
@@ -939,28 +576,6 @@ Outputs:
 
 See also:
   pop_runhtb()
-
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts,
-                and Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## obj = ef_sqsub_driver()
@@ -977,26 +592,6 @@ Outputs:
 See also:
   @ef_sqsub_driver/format_scheduler
   @ef_sqsub_driver/read_jobs
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02
-
 ```
 
 ## out = read_jobs(~, result_str)
@@ -1017,26 +612,6 @@ Outputs:
 
 See also:
   pop_runhtb
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = format_scheduler(~, job_spec)
@@ -1058,26 +633,6 @@ Outputs:
 
 See also:
   @ef_base_driver/submit_line
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = read_jobs(~, result_str)
@@ -1097,26 +652,6 @@ Outputs:
 
 See also:
   pop_runhtb
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = format_scheduler(~, job_spec)
@@ -1138,26 +673,6 @@ Outputs:
 
 See also:
   @ef_base_driver/submit_line
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## obj = ef_sbatch_driver()
@@ -1174,26 +689,6 @@ Outputs:
 See also:
   @ef_sbatch_driver/format_scheduler
   @ef_sbatch_driver/read_jobs
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out=pop_rfind(projRoot, searchRoot)
@@ -1213,27 +708,6 @@ Outputs:
 
 See also:
   pop_runhtb();
-
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Tyler K. Collins
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## batch_config = pop_batch_edit
@@ -1283,26 +757,6 @@ If a field is modified without a termination the edit will be ignored
 when OK is clicked.
 
 See also: pop_runhtb()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## pop_loadbatchconfig(fname,fpath)
@@ -1318,7 +772,7 @@ Graphical Interface: Accessed from the pop_runhtb GUI button "Load
 batch_config".
 
   Batch configuration file: opens file browser to select *.cfg file(s),
-  then populated the edit field with the file name list where the order
+  then populates the edit field with the file name list where the order
   of the files can be manipulated prior to opening them into the workspace.
 
   Cancel: Ignore changes and close the GUI.
@@ -1336,26 +790,6 @@ Notes: If the inputs are empty launch the GUI.
 Outputs: Stores batch_config structure in the base workspace. 
 
 See also: pop_runhtb()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## pop_runhtb(htb_fname, htb_fpath, input_fname, input_fpath)
@@ -1382,28 +816,6 @@ Outputs:
 
 See also:
   pop_savehtb(), pop_batch_edit(), pop_context_edit() 
-
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts,
-                and Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## rval = find_hints_context_config(context_config, varname)
@@ -1420,26 +832,6 @@ Inputs:
 
 Outputs:
   rval           - the string from the context_config.misc right side
-  
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
 ```
 
 ## com = pop_savehtb(EEG, htb_fname, htb_fpath)
@@ -1449,7 +841,7 @@ pop_savehtb() - Saves the current dataset as a history template file.
   Saves the current dataset's history field to a text editable file with
   the extension "htb" (History Template Batching file). The history
   template batching file is a text file containing an EEGLAB dataset
-  history that has been formated to be applied to several data files
+  history that has been formatted to be applied to several data files
   sequentially. The formatting of the history template batching files
   revolve around the input and output file names. More specifically, the
   file names are replaced with "[batch_dfn]" [batch Data File Name] (eg. "InputFName.raw" =
@@ -1504,28 +896,6 @@ Outputs:
 
 See also:
   pop_runhtb()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts and 
-                Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not,
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## batch_config=init_batch_config()
@@ -1540,27 +910,6 @@ closed it is translated back to a structure and is only handled as a
 structure by other functions and the workspace.
 
 See also: pop_runhtb(), pop_batch_edit(), propgrid2batchconfig()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts,
-                and Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## batchconfig = propgrid2batchconfig(propgrid,batchconfig)
@@ -1593,26 +942,6 @@ structure by other functions and the workspace.
 
 
 See also: pop_runhtb(), pop_batch_edit(), init_batch_config()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## batch_config=text2struct_bc(fname)
@@ -1636,26 +965,6 @@ Outputs:
                   Batching file execution.
 
 See also: pop_loadbatchconfig, pop_batch_edit(), pop_runhtb()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## properties = batchconfig2propgrid(batchconfig)
@@ -1687,27 +996,6 @@ closed it is translated back to a structure and is only handled as a
 structure by other functions and the workspace.
 
 See also: pop_runhtb(), pop_batch_edit()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, Andrew Lofts,
-                Michael Cichonski, and Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = config_parse(in)
@@ -1731,26 +1019,6 @@ Outputs:
 See:
   tree_new
   config_parse_multilevel
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## out = config_parse_multilevel(in)
@@ -1774,26 +1042,6 @@ Outputs:
 See:
   tree_new
   config_parse
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## tmp_histstr=batch_strswap(tmp_histstr,batch_config,varargin)
@@ -1827,7 +1075,7 @@ Optional Inputs:
   typically obtained via the data file selection in pop_runhtb (EEGLAB
   menu File > Batch > Run history template batch).
 
-  datafpath        = The name of the data path. This is swapped into any 
+  datafpath        = The data file path. This is swapped into any 
   instance of [batch_dfp] within the tmp_histstr input array. This is
   typically obtained via the data file selection in pop_runhtb (EEGLAB
   menu File > Batch > Run history template batch).
@@ -1843,7 +1091,7 @@ Optional Inputs:
   obtained from context_config.log.
 
   local_dependency = The name of the absolute or relative path (from 
-  local_project) of the folder containging functions that need to be 
+  local_project) of the folder containing functions that need to be 
   added to the Octave/Matlab path. This is swapped into any instance of 
   [local_dependency] within the tmp_histstr input array. This is typically 
   obtained from context_config.local_dependency. 
@@ -1880,27 +1128,6 @@ Outputs:
                 been swapped with their respective val strings.
 
 See also: pop_runhtb(), ef_gen_m(), key_strswap()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## instr=key_strswap(instr,keystr,swapstr)
@@ -1940,7 +1167,7 @@ instr = 'The name of the input file is ABC_s01_task1_raw.set'
 By specifying specific swapstr characters within instr it is also
 possible to manipulate how the swapstr ends up being expressed in the
 resulting instr. This can be valuable when generating an
-ourput filename given an input file name in swapstr. For example, if we
+output filename given an input file name in swapstr. For example, if we
 want to truncate the beginning of the infname and change the suffix of
 the infname when generating the output file name we could modify instr
 such that:
@@ -1964,26 +1191,6 @@ replaces the keystr instances up-to and including the bracket, The
 resulting instr.
 
 See also: ef_gem_m(), batch_strswap()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## swapstr=file_strswap(fname,varargin)
@@ -2006,26 +1213,6 @@ Outputs:
             been swapped with their respective val strings.
 
 See also: pop_runhtb(), key_strswap()
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by James A. Desjardins, Allan Campopiano, and Andrew Lofts
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## struct2text(instruct,savename)
@@ -2052,31 +1239,6 @@ Notes:
 Typical use:
 
 See also: pop_batch_edit, pop_context_edit(),
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by Allan Campopiano with contributions from 
-James Desjardins and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## res = tree_new()
@@ -2105,28 +1267,6 @@ Outputs:
   element  - stored element in the tree
   node     - element id of the new node
   children - cell array of children element ids
-
-
-Copyright (C) 2017 Brock University Cognitive and Affective Neuroscience Lab
-
-Code written by Mae Kennedy
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## context_config = pop_context_edit
@@ -2162,30 +1302,6 @@ If a field is modified without a termination the edit will be ignored
 when OK is clicked.
 
 See also: pop_runhtb()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by James A. Desjardins with contributions from 
-Allan Campopiano and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## context_config=init_context_config
@@ -2200,30 +1316,6 @@ closed it is translated back to a structure and is only handled as a
 structure by other functions and the workspace.
 
 See also: pop_runhtb(), pop_context_edit(), propgrid2contextconfig()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by James A. Desjardins with contributions from 
-Allan Campopiano and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
 ```
 
 ## properties = contextconfig2propgrid(contextconfig)
@@ -2248,31 +1340,6 @@ closed it is translated back to a structure and is only handled as a
 structure by other functions and the workspace.
 
 See also: pop_runhtb(), pop_context_edit()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by James A. Desjardins with contributions from 
-Allan Campopiano and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## contextconfig = propgrid2contextconfig(propgrid)
@@ -2297,31 +1364,6 @@ closed it is translated back to a structure and is only handled as a
 structure by other functions and the workspace.
 
 See also: pop_runhtb(), pop_context_edit(), init_context_config()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by James A. Desjardins with contributions from 
-Allan Campopiano and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## context_config=text2struct_cc(fname)
@@ -2340,31 +1382,6 @@ Outputs:
                      Batching file execution.
 
 See also: pop_context_edit(), pop_runhtb()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by Allan Campopiano with contributions from 
-James Desjardins and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
 ```
 
 ## outstr=context_strswap(instr)
@@ -2404,31 +1421,9 @@ Typical use: This function is used to convert the system commands
 button in the pop_context_edit GUI.
 
 See also: pop_context_edit()
-
-Copyright (C) 2013 BUCANL
-
-Code originally written by James A. Desjardins with contributions from 
-Allan Campopiano and Andrew Lofts, supported by NSERC funding to 
-Sidney J. Segalowitz at the Jack and Nora Walker Canadian Centre for 
-Lifespan Development Research (Brock University), and a Dedicated Programming 
-award from SHARCNet, Compute Ontario.
-
-This program is free software; you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation; either version 2 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program (LICENSE.txt file in the root directory); if not, 
-write to the Free Software Foundation, Inc., 59 Temple Place,
-Suite 330, Boston, MA  02111-1307  USA
-
-
-
 ```
+
+***
+
+[ :house: **Return to Main Page**](https://github.com/BUCANL/Vised-Marks/wiki) 
 
